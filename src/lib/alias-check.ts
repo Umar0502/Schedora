@@ -1,0 +1,1 @@
+export const aliasCheck = 'The @ alias resolves correctly.'
