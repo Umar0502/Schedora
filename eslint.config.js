@@ -19,4 +19,13 @@ export default defineConfig([
       globals: globals.browser,
     },
   },
+  {
+    // Generated shadcn/ui components intentionally export helpers such as
+    // `buttonVariants` next to the component. We keep these files untouched so
+    // they can be updated from the shadcn CLI, and relax only this rule here.
+    files: ['src/components/ui/**/*.{ts,tsx}'],
+    rules: {
+      'react-refresh/only-export-components': 'off',
+    },
+  },
 ])
